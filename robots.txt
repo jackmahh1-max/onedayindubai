@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /$
+Allow: /index.html
+Allow: /styles.css
+Allow: /script.js
+Allow: /images/
+
+Disallow: /about.html
+Disallow: /contact.html
+Disallow: /privacy-policy.html
+Disallow: /disclaimer.html
+
+Sitemap: https://onedayindubai.vercel.app/sitemap.xml
